@@ -1,4 +1,4 @@
-name: Deploy ShopVerse to GitHub Pages
+name: Deploy DoctorPlus to GitHub Pages
 
 on:
   push:

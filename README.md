@@ -92,16 +92,23 @@ DB_PASSWORD=secret
 
 ## GitHub Pages Deployment
 
-1. Push this repository to GitHub.
-2. Go to **Settings → Pages → Build and deployment**.
-3. Set source to **GitHub Actions**.
-4. On push to `main`, the workflow builds the frontend with `VITE_DEMO_MODE=true`.
+Your live URL (repo `test2`):
 
-The live demo runs entirely in the browser with static data — no PHP server required.
+**https://nightpgmr.github.io/test2/**
 
-If your repository is named `shopverse`, the app will be available at:
+### One-time setup on GitHub
 
-`https://<username>.github.io/shopverse/`
+1. Open [github.com/nightpgmr/test2/settings/pages](https://github.com/nightpgmr/test2/settings/pages)
+2. Under **Build and deployment → Source**, choose **GitHub Actions**
+3. Push to `main` — the workflow builds and deploys automatically
+
+### Manual deploy trigger
+
+1. Open [github.com/nightpgmr/test2/actions](https://github.com/nightpgmr/test2/actions)
+2. Select **Deploy DoctorPlus to GitHub Pages**
+3. Click **Run workflow**
+
+The workflow sets `VITE_BASE_PATH=/<repo-name>/` and `VITE_DEMO_MODE=true` so the demo works without a PHP backend.
 
 ## Feature Roadmap
 
